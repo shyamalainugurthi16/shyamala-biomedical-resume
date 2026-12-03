@@ -28,13 +28,6 @@ Expected Graduation: 2027
 - Developing a patient monitoring system for chronic heart disease.
 - Focused on continuous patient monitoring and treatment support.
 - Working with biomedical monitoring technology.
-
-### 2. Laser Doppler Blood Perfusion Monitor for Microvascular Health Screening
-
-- Developing a blood perfusion monitoring system.
-- Focused on microvascular health screening.
-- Exploring non-invasive monitoring technology.
-
 ## TECHNICAL SKILLS
 - Biomedical Instrumentation
 - Medical Devices
